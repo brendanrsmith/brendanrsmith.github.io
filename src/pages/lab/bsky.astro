@@ -181,6 +181,7 @@ import Lab from "../../layouts/Lab.astro";
   <div class="error" id="error" hidden></div>
 
   <script>
+    // @ts-nocheck — lab experiment; plain JS, not type-checked
     const API = "https://public.api.bsky.app/xrpc";
 
     async function xrpc(method, params = {}) {
